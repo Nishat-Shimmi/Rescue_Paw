@@ -1,0 +1,6 @@
+{
+  "name": "PawGuard BD",
+  "description": "Report cruelty. Protect strays. Build safer communities. Bangladesh's community animal safety and welfare platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
